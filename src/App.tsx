@@ -1,5 +1,3 @@
-import V8 from "./assets/motor-v8-original-dots-laranja.gif";
-
 export default function App() {
   return (
     <main className="page">
@@ -7,7 +5,7 @@ export default function App() {
       {/* APRESENTAÇÃO */}
       <section className="hero-section">
 
-        <img src={V8} alt="Motor V8" className="motor" />
+        <img src="motor-v8-original-dots-laranja.gif" alt="Motor V8" className="motor" />
 
         <header className="header">
           <h3 className="dotFonts">
