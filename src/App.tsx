@@ -14,7 +14,7 @@ export default function App() {
 
           <nav>
             <a href="https://discord.gg/fQ6HeaeGc3">contato</a>
-            <a href="https://github.com/PneumaticStudios">github</a>
+            <a href="https://github.com/PneumaticStudiosSoftware">github</a>
           </nav>
         </header>
 
